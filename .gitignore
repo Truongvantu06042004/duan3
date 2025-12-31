@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Training outputs
+out/
+
+# SUMO outputs/logs
+logfile.txt
+scenario/**/edgeData.xml
+scenario/**/stats.xml
+scenario/**/tripinfos.xml
+
+# Generated per-seed routes (reproducible via tools/gen_routes.py)
+scenario/**/generated_routes*/

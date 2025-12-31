@@ -1,0 +1,11 @@
+Evaluation summary (means/std use nwt_abs and vqs)
+nwt_abs_fds_mean=10762.155 nwt_abs_fds_std=745.796
+nwt_abs_adap_mean=8335.713 nwt_abs_adap_std=698.387
+vqs_fds_mean=1387.380 vqs_fds_std=38.389
+vqs_adap_mean=1214.310 vqs_adap_std=40.177
+Paired left-tailed t-test (Adaptive - FDS): mean_diff < 0
+nwt_abs: {'n': 100.0, 'mean_diff': -2426.442, 'std_diff': 1124.2670735922302, 't_score': -21.582434076336444, 'p_value': 0.0}
+vqs: {'n': 100.0, 'mean_diff': -173.07, 'std_diff': 50.91650027250498, 't_score': -33.99094577862378, 'p_value': 0.0}
+Paired left-tailed t-test (DDQN - FDS): mean_diff < 0
+nwt_abs: {'n': 100.0, 'mean_diff': -902.5500000000002, 'std_diff': 1117.6223489392498, 't_score': -8.075625911173146, 'p_value': 3.3306690738754696e-16}
+vqs: {'n': 100.0, 'mean_diff': -110.24, 'std_diff': 55.02710443247239, 't_score': -20.03376356742216, 'p_value': 0.0}
